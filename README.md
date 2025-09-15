@@ -76,6 +76,8 @@ python -m src.data_processing.extract_tables --year {연도}
 python -m src.data_processing.meta_linker --year {연도}
 ```
 
+---
+
 ## 일괄 실행
 ### 1. `run.py`
 - run.py를 실행하면 data/raw 디렉토리에 있는 모든 연도의 감사보고서에 대해 아래 작업이 순차적으로 수행됨 :
