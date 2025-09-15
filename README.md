@@ -44,8 +44,6 @@
 - 텍스트와 표를 분리하여 추출  
 - 저장 로직은 `extract_sections.py`, `extract_tables.py`에서 담당
 
----
-
 ### 2. `extract_sections.py`
 - 감사보고서의 “주석” 섹션 텍스트를 파싱
 - 결과를 `processed/jsons/{year}/notes.json` 으로 저장  
@@ -54,7 +52,6 @@
 ```bash
 python -m src.data_processing.extract_sections --year {연도}
 ```
----
 
 ### 3. `extract_sections.py`
 - 감사보고서의 "주석" 섹션 표 추출
@@ -65,8 +62,6 @@ python -m src.data_processing.extract_sections --year {연도}
 ```bash
 python -m src.data_processing.extract_tables --year {연도}
 ```
-
----
 
 ### 4. `meta_linker.py`
 - notes.json의 tables 목록을 순회
@@ -80,8 +75,6 @@ python -m src.data_processing.extract_tables --year {연도}
 ```bash
 python -m src.data_processing.meta_linker --year {연도}
 ```
-
----
 
 ## 일괄 실행
 ### 1. `run.py`
