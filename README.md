@@ -130,7 +130,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. `main.py` 실행 방법
-- **프로젝트 루트 (여기서는 nlp3폴더)**에서 실행
+- **프로젝트 루트**에서 실행
 ``` bash
 python3 -m src.data_processing.main
 ```
