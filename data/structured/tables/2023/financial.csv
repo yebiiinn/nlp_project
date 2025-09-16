@@ -1,0 +1,6 @@
+﻿report_id,statement_id,type,currency,unit,json,table
+2023,46,OCI,KRW,백만원,jsons/2023/financial.json,tables/2023/financial_포괄손익계산서.csv
+2023,47,CSE,KRW,백만원,jsons/2023/financial.json,tables/2023/financial_자본변동표.csv
+2023,48,PL,KRW,백만원,jsons/2023/financial.json,tables/2023/financial_손익계산서.csv
+2023,49,BS,KRW,백만원,jsons/2023/financial.json,tables/2023/financial_재무상태표.csv
+2023,50,CF,KRW,백만원,jsons/2023/financial.json,tables/2023/financial_현금흐름표.csv

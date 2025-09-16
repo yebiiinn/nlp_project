@@ -1,0 +1,6 @@
+﻿report_id,section_id,section_name,json_path
+2023,2023001,독립된 감사인의 감사보고서,data/processed/jsons/2023/sections.json
+2023,2023002,(첨부)재 무 제 표,data/processed/jsons/2023/sections.json
+2023,2023003,주석,data/processed/jsons/2023/sections.json
+2023,2023004,내부회계관리제도 감사 또는 검토의견,data/processed/jsons/2023/sections.json
+2023,2023005,외부감사 실시내용,data/processed/jsons/2023/sections.json

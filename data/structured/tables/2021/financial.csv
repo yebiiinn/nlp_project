@@ -1,0 +1,6 @@
+﻿report_id,statement_id,type,currency,unit,json,table
+2021,36,OCI,KRW,백만원,jsons/2021/financial.json,tables/2021/financial_포괄손익계산서.csv
+2021,37,CSE,KRW,백만원,jsons/2021/financial.json,tables/2021/financial_자본변동표.csv
+2021,38,PL,KRW,백만원,jsons/2021/financial.json,tables/2021/financial_손익계산서.csv
+2021,39,BS,KRW,백만원,jsons/2021/financial.json,tables/2021/financial_재무상태표.csv
+2021,40,CF,KRW,백만원,jsons/2021/financial.json,tables/2021/financial_현금흐름표.csv

@@ -1,0 +1,6 @@
+﻿report_id,statement_id,type,currency,unit,json,table
+2016,11,OCI,KRW,백만원,jsons/2016/financial.json,tables/2016/financial_포괄손익계산서.csv
+2016,12,CSE,KRW,백만원,jsons/2016/financial.json,tables/2016/financial_자본변동표.csv
+2016,13,PL,KRW,백만원,jsons/2016/financial.json,tables/2016/financial_손익계산서.csv
+2016,14,BS,KRW,백만원,jsons/2016/financial.json,tables/2016/financial_재무상태표.csv
+2016,15,CF,KRW,백만원,jsons/2016/financial.json,tables/2016/financial_현금흐름표.csv

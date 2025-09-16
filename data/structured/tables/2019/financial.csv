@@ -1,0 +1,6 @@
+﻿report_id,statement_id,type,currency,unit,json,table
+2019,26,OCI,KRW,백만원,jsons/2019/financial.json,tables/2019/financial_포괄손익계산서.csv
+2019,27,CSE,KRW,백만원,jsons/2019/financial.json,tables/2019/financial_자본변동표.csv
+2019,28,PL,KRW,백만원,jsons/2019/financial.json,tables/2019/financial_손익계산서.csv
+2019,29,BS,KRW,백만원,jsons/2019/financial.json,tables/2019/financial_재무상태표.csv
+2019,30,CF,KRW,백만원,jsons/2019/financial.json,tables/2019/financial_현금흐름표.csv
