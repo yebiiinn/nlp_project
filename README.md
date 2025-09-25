@@ -146,3 +146,6 @@ python3 -m src.data_processing.main
 - data/processed/jsons/{연도} 폴더에 'financial.json', 'notes.json', 'sections.json' 저장 
 - data/processed/tables/{연도} 폴더에 재무제표(financil_*.csv), 주석 table(L1-*.csv) 저장
 - data/structured/{연도} 폴더에 'financial_concepts.csv', 'financial_facts.csv', 'financial.csv', 'note_meta.csv', 'report_meta.csv', 'sections_meta.csv' 저장
+
+### 5. 분석
+notebooks에 있는 ipynb 파일들은 분석에 사용된 코드임.
